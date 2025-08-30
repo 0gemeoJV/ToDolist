@@ -1,0 +1,31 @@
+.add-button{
+    width: 150px;
+    border: none;
+    height: 2.5rem;
+    background-color: #5A4B81;
+    color: white;
+    transition-duration: 0.2s;
+    border-radius: 10px;
+}
+
+.button-list{
+    color: #5A4B81;
+    border-radius: 3px;
+    padding: 10px 12px;
+    border: none;
+    font-size: 14px;
+    background-color: #201B2D;
+}
+
+.concluido:hover{
+    background-color: #66D977;
+}
+
+.apagar:hover{
+    background-color: #931622;
+}
+
+p{
+    width: 100%;
+    text-align: center;
+}
